@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "migrations": [
+    "0000_init.sql",
+    "0001_run_steps.sql"
+  ],
+  "tables": {
+    "settings": {
+      "rows": 0
+    },
+    "settings_history": {
+      "rows": 0
+    },
+    "source_groups": {
+      "rows": 0
+    },
+    "runs": {
+      "rows": 342
+    },
+    "run_steps": {
+      "rows": 0
+    },
+    "scan_results": {
+      "rows": 0
+    }
+  }
+}
