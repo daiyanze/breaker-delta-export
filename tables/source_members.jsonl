@@ -1,0 +1,45 @@
+{"group_id":"bluesky","position":0,"name":"simonwillison.net"}
+{"group_id":"bluesky","position":1,"name":"karpathy.bsky.social"}
+{"group_id":"bluesky","position":2,"name":"gdb.bsky.social"}
+{"group_id":"bluesky","position":3,"name":"techcrunch.com"}
+{"group_id":"bluesky","position":4,"name":"theverge.com"}
+{"group_id":"bluesky","position":5,"name":"wired.com"}
+{"group_id":"bluesky","position":6,"name":"arstechnica.com"}
+{"group_id":"gh_releases","position":0,"name":"llama.cpp"}
+{"group_id":"gh_releases","position":1,"name":"vLLM"}
+{"group_id":"gh_releases","position":2,"name":"Claude Code"}
+{"group_id":"hackernews","position":0,"name":"Front page"}
+{"group_id":"hackernews","position":1,"name":"Show HN"}
+{"group_id":"official_blogs","position":0,"name":"OpenAI news"}
+{"group_id":"official_blogs","position":1,"name":"Google DeepMind blog"}
+{"group_id":"official_blogs","position":2,"name":"Google Research blog"}
+{"group_id":"official_blogs","position":3,"name":"Hugging Face blog"}
+{"group_id":"official_blogs","position":4,"name":"Mistral AI news"}
+{"group_id":"official_blogs","position":5,"name":"NVIDIA blog"}
+{"group_id":"official_blogs","position":6,"name":"AWS machine learning blog"}
+{"group_id":"official_blogs","position":7,"name":"GitHub blog, AI and ML"}
+{"group_id":"official_blogs","position":8,"name":"Microsoft Research"}
+{"group_id":"official_blogs","position":9,"name":"BAIR blog"}
+{"group_id":"official_blogs","position":10,"name":"LangChain blog"}
+{"group_id":"official_blogs","position":11,"name":"The Keyword"}
+{"group_id":"official_blogs","position":12,"name":"Ollama blog"}
+{"group_id":"official_blogs","position":13,"name":"Databricks blog"}
+{"group_id":"official_blogs","position":14,"name":"Cloudflare blog"}
+{"group_id":"official_blogs","position":15,"name":"GitHub changelog"}
+{"group_id":"official_blogs","position":16,"name":"Mozilla blog"}
+{"group_id":"tech_media","position":0,"name":"TechCrunch, AI"}
+{"group_id":"tech_media","position":1,"name":"The Verge, AI"}
+{"group_id":"tech_media","position":2,"name":"Ars Technica, AI"}
+{"group_id":"tech_media","position":3,"name":"MIT Technology Review, AI"}
+{"group_id":"tech_media","position":4,"name":"The Decoder"}
+{"group_id":"tech_media","position":5,"name":"Simon Willison's Weblog"}
+{"group_id":"tech_media","position":6,"name":"Import AI"}
+{"group_id":"tech_media","position":7,"name":"Latent Space"}
+{"group_id":"tech_media","position":8,"name":"Interconnects"}
+{"group_id":"tech_media","position":9,"name":"Sebastian Raschka's magazine"}
+{"group_id":"tech_media","position":10,"name":"Dwarkesh"}
+{"group_id":"tech_media","position":11,"name":"SemiAnalysis"}
+{"group_id":"tech_media","position":12,"name":"One Useful Thing"}
+{"group_id":"tech_media","position":13,"name":"Platformer"}
+{"group_id":"tech_media","position":14,"name":"Y Combinator blog"}
+{"group_id":"tech_media","position":15,"name":"LessWrong"}

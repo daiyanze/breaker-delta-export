@@ -2,25 +2,90 @@
   "format": 1,
   "migrations": [
     "0000_init.sql",
-    "0001_run_steps.sql"
+    "0001_run_steps.sql",
+    "0002_content.sql",
+    "0003_model_usage.sql",
+    "0004_scan_results_group_ok.sql",
+    "0005_source_facts.sql",
+    "0006_evidence.sql",
+    "0007_desk_audit.sql",
+    "0008_review_attempts.sql",
+    "0009_setup_steps.sql"
   ],
   "tables": {
     "settings": {
-      "rows": 0
+      "rows": 1
     },
     "settings_history": {
-      "rows": 0
+      "rows": 1
     },
     "source_groups": {
-      "rows": 0
+      "rows": 20
+    },
+    "source_facts": {
+      "rows": 20
+    },
+    "source_texts": {
+      "rows": 60
+    },
+    "source_members": {
+      "rows": 45
     },
     "runs": {
-      "rows": 355
+      "rows": 379
     },
     "run_steps": {
-      "rows": 0
+      "rows": 182
     },
     "scan_results": {
+      "rows": 224
+    },
+    "echoes": {
+      "rows": 4104
+    },
+    "echo_metrics": {
+      "rows": 45583
+    },
+    "topics": {
+      "rows": 0
+    },
+    "topic_aliases": {
+      "rows": 0
+    },
+    "topic_edits": {
+      "rows": 0
+    },
+    "wave_points": {
+      "rows": 0
+    },
+    "summaries": {
+      "rows": 0
+    },
+    "summary_texts": {
+      "rows": 0
+    },
+    "summary_evidence": {
+      "rows": 0
+    },
+    "events": {
+      "rows": 0
+    },
+    "predictions": {
+      "rows": 0
+    },
+    "verdicts": {
+      "rows": 0
+    },
+    "evidence": {
+      "rows": 0
+    },
+    "review_attempts": {
+      "rows": 0
+    },
+    "corrections": {
+      "rows": 0
+    },
+    "correction_texts": {
       "rows": 0
     }
   }

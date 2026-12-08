@@ -1,0 +1,60 @@
+{"group_id":"app_store","lang":"en","description":"Top free apps in the United States"}
+{"group_id":"app_store","lang":"ja","description":"米国の無料アプリランキング"}
+{"group_id":"app_store","lang":"zh","description":"美国区免费应用排行榜"}
+{"group_id":"arxiv","lang":"en","description":"Newest submissions in cs.AI, cs.CL and cs.LG"}
+{"group_id":"arxiv","lang":"ja","description":"cs.AI、cs.CL、cs.LG の新着論文"}
+{"group_id":"arxiv","lang":"zh","description":"cs.AI、cs.CL、cs.LG 的最新投稿"}
+{"group_id":"bluesky","lang":"en","description":"7 accounts"}
+{"group_id":"bluesky","lang":"ja","description":"7 アカウント"}
+{"group_id":"bluesky","lang":"zh","description":"7 个账号"}
+{"group_id":"daily_papers","lang":"en","description":"The day's featured papers"}
+{"group_id":"daily_papers","lang":"ja","description":"その日の注目論文"}
+{"group_id":"daily_papers","lang":"zh","description":"当日精选论文"}
+{"group_id":"devto","lang":"en","description":"Top posts of the day"}
+{"group_id":"devto","lang":"ja","description":"その日の人気記事"}
+{"group_id":"devto","lang":"zh","description":"当日热门文章"}
+{"group_id":"federal_register","lang":"en","description":"Newest documents that mention artificial intelligence"}
+{"group_id":"federal_register","lang":"ja","description":"人工知能に言及する最新の文書"}
+{"group_id":"federal_register","lang":"zh","description":"提及人工智能的最新文件"}
+{"group_id":"gh_releases","lang":"en","description":"Releases of 3 watched repositories, counted as one"}
+{"group_id":"gh_releases","lang":"ja","description":"注目する 3 リポジトリのリリース、一つの情報源として数える"}
+{"group_id":"gh_releases","lang":"zh","description":"3 个关注仓库的版本发布，算作一个来源"}
+{"group_id":"github","lang":"en","description":"Repositories gaining stars fast"}
+{"group_id":"github","lang":"ja","description":"スターが急増しているリポジトリ"}
+{"group_id":"github","lang":"zh","description":"星标快速上涨的仓库"}
+{"group_id":"google_news","lang":"en","description":"A news search for AI"}
+{"group_id":"google_news","lang":"ja","description":"「AI」のニュース検索"}
+{"group_id":"google_news","lang":"zh","description":"以“AI”搜索到的新闻"}
+{"group_id":"hackernews","lang":"en","description":"Front page and Show HN, counted as one"}
+{"group_id":"hackernews","lang":"ja","description":"トップページと Show HN、一つの情報源として数える"}
+{"group_id":"hackernews","lang":"zh","description":"首页与 Show HN，算作一个来源"}
+{"group_id":"hf_spaces","lang":"en","description":"Spaces on the trending list"}
+{"group_id":"hf_spaces","lang":"ja","description":"トレンド入りした Spaces"}
+{"group_id":"hf_spaces","lang":"zh","description":"趋势榜上的 Spaces"}
+{"group_id":"huggingface","lang":"en","description":"Models on the trending list"}
+{"group_id":"huggingface","lang":"ja","description":"トレンド入りしたモデル"}
+{"group_id":"huggingface","lang":"zh","description":"趋势榜上的模型"}
+{"group_id":"lobsters","lang":"en","description":"Hottest stories"}
+{"group_id":"lobsters","lang":"ja","description":"人気の投稿"}
+{"group_id":"lobsters","lang":"zh","description":"最热门的帖子"}
+{"group_id":"mastodon","lang":"en","description":"Links trending on mastodon.social"}
+{"group_id":"mastodon","lang":"ja","description":"mastodon.social で話題のリンク"}
+{"group_id":"mastodon","lang":"zh","description":"mastodon.social 上的热门链接"}
+{"group_id":"official_blogs","lang":"en","description":"17 feeds from labs and engineering teams, counted as one"}
+{"group_id":"official_blogs","lang":"ja","description":"研究所と開発チームの 17 フィード、一つの情報源として数える"}
+{"group_id":"official_blogs","lang":"zh","description":"17 个实验室与工程团队的订阅源，算作一个来源"}
+{"group_id":"openrouter","lang":"en","description":"Models newly listed"}
+{"group_id":"openrouter","lang":"ja","description":"新しく掲載されたモデル"}
+{"group_id":"openrouter","lang":"zh","description":"新上架的模型"}
+{"group_id":"producthunt","lang":"en","description":"Newly launched products"}
+{"group_id":"producthunt","lang":"ja","description":"新しく公開されたプロダクト"}
+{"group_id":"producthunt","lang":"zh","description":"新发布的产品"}
+{"group_id":"stackexchange","lang":"en","description":"Hot questions across the network"}
+{"group_id":"stackexchange","lang":"ja","description":"ネットワーク全体の人気の質問"}
+{"group_id":"stackexchange","lang":"zh","description":"全站热门问题"}
+{"group_id":"tech_media","lang":"en","description":"16 outlets, counted as one"}
+{"group_id":"tech_media","lang":"ja","description":"16 媒体、一つの情報源として数える"}
+{"group_id":"tech_media","lang":"zh","description":"16 家媒体，算作一个来源"}
+{"group_id":"wikipedia","lang":"en","description":"The previous day's most read articles on English Wikipedia"}
+{"group_id":"wikipedia","lang":"ja","description":"英語版ウィキペディアで前日に最も読まれた記事"}
+{"group_id":"wikipedia","lang":"zh","description":"英文维基百科前一天阅读最多的条目"}
