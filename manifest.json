@@ -10,14 +10,16 @@
     "0006_evidence.sql",
     "0007_desk_audit.sql",
     "0008_review_attempts.sql",
-    "0009_setup_steps.sql"
+    "0009_setup_steps.sql",
+    "0010_rows_written.sql",
+    "0011_run_rows_written.sql"
   ],
   "tables": {
     "settings": {
       "rows": 1
     },
     "settings_history": {
-      "rows": 1
+      "rows": 2
     },
     "source_groups": {
       "rows": 20
@@ -32,22 +34,22 @@
       "rows": 45
     },
     "runs": {
-      "rows": 379
+      "rows": 403
     },
     "run_steps": {
-      "rows": 182
+      "rows": 354
     },
     "scan_results": {
-      "rows": 224
+      "rows": 609
     },
     "echoes": {
-      "rows": 4104
+      "rows": 6525
     },
     "echo_metrics": {
-      "rows": 45583
+      "rows": 58347
     },
     "topics": {
-      "rows": 0
+      "rows": 20
     },
     "topic_aliases": {
       "rows": 0
