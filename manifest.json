@@ -12,7 +12,11 @@
     "0008_review_attempts.sql",
     "0009_setup_steps.sql",
     "0010_rows_written.sql",
-    "0011_run_rows_written.sql"
+    "0011_run_rows_written.sql",
+    "0012_model_jobs.sql",
+    "0013_model_jobs_created.sql",
+    "0014_without_rowid.sql",
+    "0015_run_retries.sql"
   ],
   "tables": {
     "settings": {
@@ -34,22 +38,22 @@
       "rows": 45
     },
     "runs": {
-      "rows": 403
+      "rows": 427
     },
     "run_steps": {
-      "rows": 354
+      "rows": 644
     },
     "scan_results": {
-      "rows": 609
+      "rows": 974
     },
     "echoes": {
-      "rows": 6525
+      "rows": 7835
     },
     "echo_metrics": {
-      "rows": 58347
+      "rows": 71352
     },
     "topics": {
-      "rows": 20
+      "rows": 4464
     },
     "topic_aliases": {
       "rows": 0
@@ -58,7 +62,7 @@
       "rows": 0
     },
     "wave_points": {
-      "rows": 0
+      "rows": 4626
     },
     "summaries": {
       "rows": 0
