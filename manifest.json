@@ -23,7 +23,7 @@
       "rows": 1
     },
     "settings_history": {
-      "rows": 2
+      "rows": 4
     },
     "source_groups": {
       "rows": 20
@@ -38,22 +38,22 @@
       "rows": 45
     },
     "runs": {
-      "rows": 427
+      "rows": 451
     },
     "run_steps": {
-      "rows": 644
+      "rows": 1052
     },
     "scan_results": {
-      "rows": 974
+      "rows": 1340
     },
     "echoes": {
-      "rows": 7835
+      "rows": 9144
     },
     "echo_metrics": {
-      "rows": 71352
+      "rows": 84462
     },
     "topics": {
-      "rows": 4464
+      "rows": 7490
     },
     "topic_aliases": {
       "rows": 0
@@ -62,22 +62,22 @@
       "rows": 0
     },
     "wave_points": {
-      "rows": 4626
+      "rows": 9133
     },
     "summaries": {
-      "rows": 0
+      "rows": 28
     },
     "summary_texts": {
-      "rows": 0
+      "rows": 81
     },
     "summary_evidence": {
-      "rows": 0
+      "rows": 93
     },
     "events": {
-      "rows": 0
+      "rows": 31
     },
     "predictions": {
-      "rows": 0
+      "rows": 27
     },
     "verdicts": {
       "rows": 0
