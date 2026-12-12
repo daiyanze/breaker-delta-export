@@ -16,14 +16,16 @@
     "0012_model_jobs.sql",
     "0013_model_jobs_created.sql",
     "0014_without_rowid.sql",
-    "0015_run_retries.sql"
+    "0015_run_retries.sql",
+    "0016_imported_topics.sql",
+    "0017_legacy_slugs.sql"
   ],
   "tables": {
     "settings": {
       "rows": 1
     },
     "settings_history": {
-      "rows": 4
+      "rows": 5
     },
     "source_groups": {
       "rows": 20
@@ -38,22 +40,22 @@
       "rows": 45
     },
     "runs": {
-      "rows": 451
+      "rows": 473
     },
     "run_steps": {
-      "rows": 1052
+      "rows": 1437
     },
     "scan_results": {
-      "rows": 1340
+      "rows": 1675
     },
     "echoes": {
-      "rows": 9144
+      "rows": 10281
     },
     "echo_metrics": {
-      "rows": 84462
+      "rows": 97046
     },
     "topics": {
-      "rows": 7490
+      "rows": 8269
     },
     "topic_aliases": {
       "rows": 0
@@ -62,22 +64,22 @@
       "rows": 0
     },
     "wave_points": {
-      "rows": 9133
+      "rows": 11500
     },
     "summaries": {
-      "rows": 28
+      "rows": 80
     },
     "summary_texts": {
-      "rows": 81
+      "rows": 204
     },
     "summary_evidence": {
-      "rows": 93
+      "rows": 252
     },
     "events": {
-      "rows": 31
+      "rows": 76
     },
     "predictions": {
-      "rows": 27
+      "rows": 67
     },
     "verdicts": {
       "rows": 0
