@@ -14,6 +14,7 @@
 {"id":"mastodon","name":"Mastodon trending links","layer":2,"enabled":1,"min_interval_minutes":0}
 {"id":"official_blogs","name":"Official blogs","layer":1,"enabled":1,"min_interval_minutes":0}
 {"id":"openrouter","name":"OpenRouter new models","layer":1,"enabled":1,"min_interval_minutes":0}
+{"id":"pre-1.0","name":"Breaker Delta before 1.0","layer":1,"enabled":0,"min_interval_minutes":60}
 {"id":"producthunt","name":"Product Hunt public feed","layer":1,"enabled":1,"min_interval_minutes":0}
 {"id":"stackexchange","name":"Stack Exchange hot questions","layer":2,"enabled":1,"min_interval_minutes":0}
 {"id":"tech_media","name":"Tech media and independent authors","layer":2,"enabled":1,"min_interval_minutes":0}

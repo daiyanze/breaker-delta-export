@@ -18,17 +18,18 @@
     "0014_without_rowid.sql",
     "0015_run_retries.sql",
     "0016_imported_topics.sql",
-    "0017_legacy_slugs.sql"
+    "0017_legacy_slugs.sql",
+    "0018_assign_jobs.sql"
   ],
   "tables": {
     "settings": {
       "rows": 1
     },
     "settings_history": {
-      "rows": 5
+      "rows": 8
     },
     "source_groups": {
-      "rows": 20
+      "rows": 21
     },
     "source_facts": {
       "rows": 20
@@ -40,22 +41,22 @@
       "rows": 45
     },
     "runs": {
-      "rows": 473
+      "rows": 497
     },
     "run_steps": {
-      "rows": 1437
+      "rows": 1869
     },
     "scan_results": {
-      "rows": 1675
+      "rows": 2040
     },
     "echoes": {
-      "rows": 10281
+      "rows": 11486
     },
     "echo_metrics": {
-      "rows": 97046
+      "rows": 109595
     },
     "topics": {
-      "rows": 8269
+      "rows": 9393
     },
     "topic_aliases": {
       "rows": 0
@@ -64,22 +65,22 @@
       "rows": 0
     },
     "wave_points": {
-      "rows": 11500
+      "rows": 14258
     },
     "summaries": {
-      "rows": 80
+      "rows": 592
     },
     "summary_texts": {
-      "rows": 204
+      "rows": 1329
     },
     "summary_evidence": {
-      "rows": 252
+      "rows": 913
     },
     "events": {
-      "rows": 76
+      "rows": 94
     },
     "predictions": {
-      "rows": 67
+      "rows": 79
     },
     "verdicts": {
       "rows": 0
