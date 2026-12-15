@@ -41,22 +41,22 @@
       "rows": 45
     },
     "runs": {
-      "rows": 521
+      "rows": 545
     },
     "run_steps": {
-      "rows": 2301
+      "rows": 2733
     },
     "scan_results": {
-      "rows": 2405
+      "rows": 2770
     },
     "echoes": {
-      "rows": 12162
+      "rows": 13354
     },
     "echo_metrics": {
-      "rows": 122026
+      "rows": 134973
     },
     "topics": {
-      "rows": 9968
+      "rows": 10879
     },
     "topic_aliases": {
       "rows": 0
@@ -65,22 +65,22 @@
       "rows": 0
     },
     "wave_points": {
-      "rows": 16890
+      "rows": 20140
     },
     "summaries": {
-      "rows": 624
+      "rows": 660
     },
     "summary_texts": {
-      "rows": 1347
+      "rows": 1389
     },
     "summary_evidence": {
-      "rows": 943
+      "rows": 984
     },
     "events": {
-      "rows": 101
+      "rows": 124
     },
     "predictions": {
-      "rows": 84
+      "rows": 96
     },
     "verdicts": {
       "rows": 0
