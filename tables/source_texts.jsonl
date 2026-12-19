@@ -54,10 +54,10 @@
 {"group_id":"mastodon","lang":"ja","description":"mastodon.social で話題のリンク"}
 {"group_id":"mastodon","lang":"zh","description":"mastodon.social 上的热门链接"}
 {"group_id":"mastodon","lang":"zh-Hant","description":"mastodon.social 上的熱門連結"}
-{"group_id":"official_blogs","lang":"en","description":"17 feeds from labs and engineering teams, counted as one"}
-{"group_id":"official_blogs","lang":"ja","description":"研究所と開発チームの 17 フィード、一つの情報源として数える"}
-{"group_id":"official_blogs","lang":"zh","description":"17 个实验室与工程团队的订阅源，算作一个来源"}
-{"group_id":"official_blogs","lang":"zh-Hant","description":"17 個實驗室與工程團隊的訂閱源，算作一個來源"}
+{"group_id":"official_blogs","lang":"en","description":"17 feeds from labs and engineering teams, one source per company"}
+{"group_id":"official_blogs","lang":"ja","description":"研究所と開発チームの 17 フィード、会社ごとに一つの情報源として数える"}
+{"group_id":"official_blogs","lang":"zh","description":"17 个实验室与工程团队的订阅源，每家公司算一个来源"}
+{"group_id":"official_blogs","lang":"zh-Hant","description":"17 個實驗室與工程團隊的訂閱源，每家公司算一個來源"}
 {"group_id":"openrouter","lang":"en","description":"Models newly listed"}
 {"group_id":"openrouter","lang":"ja","description":"新しく掲載されたモデル"}
 {"group_id":"openrouter","lang":"zh","description":"新上架的模型"}
@@ -70,10 +70,10 @@
 {"group_id":"stackexchange","lang":"ja","description":"ネットワーク全体の人気の質問"}
 {"group_id":"stackexchange","lang":"zh","description":"全站热门问题"}
 {"group_id":"stackexchange","lang":"zh-Hant","description":"全站熱門問題"}
-{"group_id":"tech_media","lang":"en","description":"16 outlets, counted as one"}
-{"group_id":"tech_media","lang":"ja","description":"16 媒体、一つの情報源として数える"}
-{"group_id":"tech_media","lang":"zh","description":"16 家媒体，算作一个来源"}
-{"group_id":"tech_media","lang":"zh-Hant","description":"16 家媒體，算作一個來源"}
+{"group_id":"tech_media","lang":"en","description":"16 outlets, one source per outlet"}
+{"group_id":"tech_media","lang":"ja","description":"16 媒体、媒体ごとに一つの情報源として数える"}
+{"group_id":"tech_media","lang":"zh","description":"16 家媒体，每家算一个来源"}
+{"group_id":"tech_media","lang":"zh-Hant","description":"16 家媒體，每家算一個來源"}
 {"group_id":"wikipedia","lang":"en","description":"The previous day's most read articles on English Wikipedia"}
 {"group_id":"wikipedia","lang":"ja","description":"英語版ウィキペディアで前日に最も読まれた記事"}
 {"group_id":"wikipedia","lang":"zh","description":"英文维基百科前一天阅读最多的条目"}

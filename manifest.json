@@ -20,14 +20,19 @@
     "0016_imported_topics.sql",
     "0017_legacy_slugs.sql",
     "0018_assign_jobs.sql",
-    "0019_news_images.sql"
+    "0019_news_images.sql",
+    "0020_facts_not_found.sql",
+    "0021_topic_scope.sql",
+    "0022_topic_attention.sql",
+    "0023_wave_momentum.sql",
+    "0024_event_points.sql"
   ],
   "tables": {
     "settings": {
       "rows": 1
     },
     "settings_history": {
-      "rows": 8
+      "rows": 9
     },
     "source_groups": {
       "rows": 21
@@ -42,22 +47,22 @@
       "rows": 45
     },
     "runs": {
-      "rows": 617
+      "rows": 641
     },
     "run_steps": {
-      "rows": 4083
+      "rows": 4539
     },
     "scan_results": {
-      "rows": 3866
+      "rows": 4231
     },
     "echoes": {
-      "rows": 16954
+      "rows": 18089
     },
     "echo_metrics": {
-      "rows": 173428
+      "rows": 182386
     },
     "topics": {
-      "rows": 13654
+      "rows": 14096
     },
     "topic_aliases": {
       "rows": 0
@@ -65,26 +70,35 @@
     "topic_edits": {
       "rows": 0
     },
+    "topic_attention": {
+      "rows": 2
+    },
     "image_hides": {
       "rows": 0
     },
     "wave_points": {
-      "rows": 30706
+      "rows": 38632
+    },
+    "event_points": {
+      "rows": 6667
+    },
+    "event_deliveries": {
+      "rows": 1
     },
     "summaries": {
-      "rows": 747
+      "rows": 749
     },
     "summary_texts": {
-      "rows": 2087
+      "rows": 2095
     },
     "summary_evidence": {
-      "rows": 1352
+      "rows": 1357
     },
     "events": {
-      "rows": 248
+      "rows": 262
     },
     "predictions": {
-      "rows": 139
+      "rows": 140
     },
     "verdicts": {
       "rows": 0

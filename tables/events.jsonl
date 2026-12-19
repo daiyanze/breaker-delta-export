@@ -246,3 +246,17 @@
 {"id":246,"type":"summary_updated","topic_id":"t0fc2db4bc0874a64810f10d0","slot":"20261218T0300","at":1797562800000,"summary_id":"sf0289c399cf58be2b4f22674","verdict_id":null,"correction_id":null,"detail":null}
 {"id":247,"type":"wave_formed","topic_id":"td1f5324adbe146a7bc714f4b","slot":"20261218T0300","at":1797562800000,"summary_id":"s72d5ed8f7fcfbef1358e7e87","verdict_id":null,"correction_id":null,"detail":null}
 {"id":248,"type":"wave_formed","topic_id":"t3c662bad1cb345a09e42f117","slot":"20261218T0300","at":1797562800000,"summary_id":"s2633bc789dd6f617ecbe453e","verdict_id":null,"correction_id":null,"detail":null}
+{"id":249,"type":"went_flat","topic_id":"tfddfccafe0f541f0949cb0fb","slot":"20261218T0400","at":1797566400000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":null}
+{"id":250,"type":"summary_updated","topic_id":"tb446725fa21846e099e840f4","slot":"20261218T0600","at":1797573600000,"summary_id":"sf1f27c7ce85b512b0d73b2f5","verdict_id":null,"correction_id":null,"detail":null}
+{"id":251,"type":"went_flat","topic_id":"tab13fea69a4246f883fbd0f6","slot":"20261218T1000","at":1797588000000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":null}
+{"id":252,"type":"went_flat","topic_id":"tf779dfa01daf4688bd5d784b","slot":"20261218T1100","at":1797591600000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":null}
+{"id":253,"type":"wave_rising","topic_id":"t6eaf7fb252674a2694eb1104","slot":"20261218T1200","at":1797595200000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":"{\"from\":24.468294888299265,\"to\":55.80734235536097,\"percent\":128.08022630971328}"}
+{"id":254,"type":"wave_formed","topic_id":"t9f7fbadeff924e7cb7ec899c","slot":"20261218T1200","at":1797595200000,"summary_id":"scbbd41963c0f947a9a468283","verdict_id":null,"correction_id":null,"detail":null}
+{"id":255,"type":"went_flat","topic_id":"t041a119035764a3e94a1f687","slot":"20261219T0200","at":1797645600000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":null}
+{"id":256,"type":"went_flat","topic_id":"t4aad6d8344324b82a2e54243","slot":"20261219T0200","at":1797645600000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":null}
+{"id":257,"type":"went_flat","topic_id":"t91857e28c2d84f639f8ae886","slot":"20261219T0200","at":1797645600000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":null}
+{"id":258,"type":"went_flat","topic_id":"ta1ebbccb628741b088bbd7cf","slot":"20261219T0200","at":1797645600000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":null}
+{"id":259,"type":"went_flat","topic_id":"tbfeff84c472949df80141346","slot":"20261219T0200","at":1797645600000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":null}
+{"id":260,"type":"went_flat","topic_id":"tc3d8a6e83c434f79b2de9cc5","slot":"20261219T0200","at":1797645600000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":null}
+{"id":261,"type":"went_flat","topic_id":"te7df72df430a4451ba293fb2","slot":"20261219T0200","at":1797645600000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":null}
+{"id":262,"type":"went_flat","topic_id":"tcb307110ff5c45b9bb4621c5","slot":"20261219T0300","at":1797649200000,"summary_id":null,"verdict_id":null,"correction_id":null,"detail":null}
