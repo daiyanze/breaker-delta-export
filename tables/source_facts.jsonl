@@ -1,3 +1,4 @@
+{"group_id":"ai_media","category":"press","delisted_at":null}
 {"group_id":"app_store","category":"charts","delisted_at":null}
 {"group_id":"arxiv","category":"papers","delisted_at":null}
 {"group_id":"bluesky","category":"key_accounts","delisted_at":null}
@@ -16,5 +17,6 @@
 {"group_id":"openrouter","category":"model_hub","delisted_at":null}
 {"group_id":"producthunt","category":"launches","delisted_at":null}
 {"group_id":"stackexchange","category":"forum","delisted_at":null}
+{"group_id":"tech_blogs","category":"press","delisted_at":null}
 {"group_id":"tech_media","category":"press","delisted_at":null}
 {"group_id":"wikipedia","category":"reference","delisted_at":null}

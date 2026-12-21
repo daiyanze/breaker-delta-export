@@ -1,3 +1,7 @@
+{"group_id":"ai_media","lang":"en","description":"44 AI outlets, newsletters and writers, one source per site"}
+{"group_id":"ai_media","lang":"ja","description":"AI のメディア・ニュースレター・書き手 44 件、サイトごとに一つの情報源として数える"}
+{"group_id":"ai_media","lang":"zh","description":"44 个 AI 媒体、通讯与作者，每个站点算一个来源"}
+{"group_id":"ai_media","lang":"zh-Hant","description":"44 個 AI 媒體、通訊與作者，每個站點算一個來源"}
 {"group_id":"app_store","lang":"en","description":"Top free apps in the United States"}
 {"group_id":"app_store","lang":"ja","description":"米国の無料アプリランキング"}
 {"group_id":"app_store","lang":"zh","description":"美国区免费应用排行榜"}
@@ -54,10 +58,10 @@
 {"group_id":"mastodon","lang":"ja","description":"mastodon.social で話題のリンク"}
 {"group_id":"mastodon","lang":"zh","description":"mastodon.social 上的热门链接"}
 {"group_id":"mastodon","lang":"zh-Hant","description":"mastodon.social 上的熱門連結"}
-{"group_id":"official_blogs","lang":"en","description":"17 feeds from labs and engineering teams, one source per company"}
-{"group_id":"official_blogs","lang":"ja","description":"研究所と開発チームの 17 フィード、会社ごとに一つの情報源として数える"}
-{"group_id":"official_blogs","lang":"zh","description":"17 个实验室与工程团队的订阅源，每家公司算一个来源"}
-{"group_id":"official_blogs","lang":"zh-Hant","description":"17 個實驗室與工程團隊的訂閱源，每家公司算一個來源"}
+{"group_id":"official_blogs","lang":"en","description":"50 feeds from labs and engineering teams, one source per company"}
+{"group_id":"official_blogs","lang":"ja","description":"研究所と開発チームの 50 フィード、会社ごとに一つの情報源として数える"}
+{"group_id":"official_blogs","lang":"zh","description":"50 个实验室与工程团队的订阅源，每家公司算一个来源"}
+{"group_id":"official_blogs","lang":"zh-Hant","description":"50 個實驗室與工程團隊的訂閱源，每家公司算一個來源"}
 {"group_id":"openrouter","lang":"en","description":"Models newly listed"}
 {"group_id":"openrouter","lang":"ja","description":"新しく掲載されたモデル"}
 {"group_id":"openrouter","lang":"zh","description":"新上架的模型"}
@@ -70,6 +74,10 @@
 {"group_id":"stackexchange","lang":"ja","description":"ネットワーク全体の人気の質問"}
 {"group_id":"stackexchange","lang":"zh","description":"全站热门问题"}
 {"group_id":"stackexchange","lang":"zh-Hant","description":"全站熱門問題"}
+{"group_id":"tech_blogs","lang":"en","description":"471 engineering blogs and tech outlets on trial: they add heat but do not form waves"}
+{"group_id":"tech_blogs","lang":"ja","description":"試用中のエンジニアリングブログと技術メディア 471 件：熱量に加わるが波は作らない"}
+{"group_id":"tech_blogs","lang":"zh","description":"471 个工程博客与科技媒体，试用中：只加热度，不参与成浪"}
+{"group_id":"tech_blogs","lang":"zh-Hant","description":"471 個工程部落格與科技媒體，試用中：只加熱度，不參與成浪"}
 {"group_id":"tech_media","lang":"en","description":"16 outlets, one source per outlet"}
 {"group_id":"tech_media","lang":"ja","description":"16 媒体、媒体ごとに一つの情報源として数える"}
 {"group_id":"tech_media","lang":"zh","description":"16 家媒体，每家算一个来源"}
