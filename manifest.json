@@ -27,7 +27,8 @@
     "0023_wave_momentum.sql",
     "0024_event_points.sql",
     "0025_model_call_failure.sql",
-    "0026_report_guides.sql"
+    "0026_report_guides.sql",
+    "0027_launch_notes.sql"
   ],
   "tables": {
     "settings": {
@@ -37,25 +38,25 @@
       "rows": 10
     },
     "source_groups": {
-      "rows": 23
+      "rows": 24
     },
     "source_facts": {
-      "rows": 22
+      "rows": 23
     },
     "source_texts": {
-      "rows": 88
+      "rows": 92
     },
     "source_members": {
-      "rows": 593
+      "rows": 599
     },
     "runs": {
-      "rows": 689
+      "rows": 713
     },
     "run_steps": {
-      "rows": 5153
+      "rows": 5178
     },
     "scan_results": {
-      "rows": 4701
+      "rows": 4724
     },
     "echoes": {
       "rows": 18957
@@ -101,6 +102,9 @@
     },
     "report_guide_texts": {
       "rows": 12
+    },
+    "launch_notes": {
+      "rows": 0
     },
     "events": {
       "rows": 496

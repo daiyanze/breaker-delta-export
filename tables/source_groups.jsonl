@@ -8,10 +8,11 @@
 {"id":"gh_releases","name":"GitHub releases watch list","layer":1,"enabled":1,"min_interval_minutes":0}
 {"id":"github","name":"GitHub breakout repositories","layer":1,"enabled":1,"min_interval_minutes":0}
 {"id":"google_news","name":"Google News, tech and AI topics","layer":2,"enabled":1,"min_interval_minutes":0}
-{"id":"hackernews","name":"Hacker News front page and Show HN","layer":1,"enabled":1,"min_interval_minutes":0}
+{"id":"hackernews","name":"Hacker News front page, Show HN and Launch HN","layer":1,"enabled":1,"min_interval_minutes":0}
 {"id":"hf_spaces","name":"Hugging Face trending Spaces","layer":1,"enabled":1,"min_interval_minutes":0}
 {"id":"huggingface","name":"Hugging Face trending models","layer":1,"enabled":1,"min_interval_minutes":0}
 {"id":"lobsters","name":"Lobsters hottest","layer":2,"enabled":1,"min_interval_minutes":0}
+{"id":"makers","name":"Maker launches in Chinese and Japanese","layer":1,"enabled":1,"min_interval_minutes":0}
 {"id":"mastodon","name":"Mastodon trending links","layer":2,"enabled":1,"min_interval_minutes":0}
 {"id":"official_blogs","name":"Official blogs","layer":1,"enabled":1,"min_interval_minutes":0}
 {"id":"openrouter","name":"OpenRouter new models","layer":1,"enabled":1,"min_interval_minutes":0}

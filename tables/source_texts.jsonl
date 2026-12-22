@@ -34,14 +34,14 @@
 {"group_id":"github","lang":"ja","description":"スターが急増しているリポジトリ"}
 {"group_id":"github","lang":"zh","description":"星标快速上涨的仓库"}
 {"group_id":"github","lang":"zh-Hant","description":"星標快速上漲的倉庫"}
-{"group_id":"google_news","lang":"en","description":"A news search for AI"}
-{"group_id":"google_news","lang":"ja","description":"「AI」のニュース検索"}
-{"group_id":"google_news","lang":"zh","description":"以“AI”搜索到的新闻"}
-{"group_id":"google_news","lang":"zh-Hant","description":"以“AI”搜尋到的新聞"}
-{"group_id":"hackernews","lang":"en","description":"Front page and Show HN, counted as one"}
-{"group_id":"hackernews","lang":"ja","description":"トップページと Show HN、一つの情報源として数える"}
-{"group_id":"hackernews","lang":"zh","description":"首页与 Show HN，算作一个来源"}
-{"group_id":"hackernews","lang":"zh-Hant","description":"首頁與 Show HN，算作一個來源"}
+{"group_id":"google_news","lang":"en","description":"A news search for AI, counted as one"}
+{"group_id":"google_news","lang":"ja","description":"「AI」のニュース検索、一つの情報源として数える"}
+{"group_id":"google_news","lang":"zh","description":"以“AI”搜索到的新闻，算作一个来源"}
+{"group_id":"google_news","lang":"zh-Hant","description":"以“AI”搜尋到的新聞，算作一個來源"}
+{"group_id":"hackernews","lang":"en","description":"Front page, Show HN and Launch HN, counted as one"}
+{"group_id":"hackernews","lang":"ja","description":"トップページ・Show HN・Launch HN、一つの情報源として数える"}
+{"group_id":"hackernews","lang":"zh","description":"首页、Show HN 与 Launch HN，算作一个来源"}
+{"group_id":"hackernews","lang":"zh-Hant","description":"首頁、Show HN 與 Launch HN，算作一個來源"}
 {"group_id":"hf_spaces","lang":"en","description":"Spaces on the trending list"}
 {"group_id":"hf_spaces","lang":"ja","description":"トレンド入りした Spaces"}
 {"group_id":"hf_spaces","lang":"zh","description":"趋势榜上的 Spaces"}
@@ -54,6 +54,10 @@
 {"group_id":"lobsters","lang":"ja","description":"人気の投稿"}
 {"group_id":"lobsters","lang":"zh","description":"最热门的帖子"}
 {"group_id":"lobsters","lang":"zh-Hant","description":"最熱門的帖子"}
+{"group_id":"makers","lang":"en","description":"5 sites where makers show what they built, one source per site or author"}
+{"group_id":"makers","lang":"ja","description":"作り手が新作を見せる 5 サイト、サイトか書き手ごとに一つの情報源として数える"}
+{"group_id":"makers","lang":"zh","description":"5 个开发者展示新作品的站点，每个站点或作者算一个来源"}
+{"group_id":"makers","lang":"zh-Hant","description":"5 個開發者展示新作品的站點，每個站點或作者算一個來源"}
 {"group_id":"mastodon","lang":"en","description":"Links trending on mastodon.social"}
 {"group_id":"mastodon","lang":"ja","description":"mastodon.social で話題のリンク"}
 {"group_id":"mastodon","lang":"zh","description":"mastodon.social 上的热门链接"}

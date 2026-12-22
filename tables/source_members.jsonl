@@ -54,6 +54,12 @@
 {"group_id":"gh_releases","position":2,"name":"Claude Code"}
 {"group_id":"hackernews","position":0,"name":"Front page"}
 {"group_id":"hackernews","position":1,"name":"Show HN"}
+{"group_id":"hackernews","position":2,"name":"Launch HN"}
+{"group_id":"makers","position":0,"name":"V2EX 分享创造"}
+{"group_id":"makers","position":1,"name":"少数派"}
+{"group_id":"makers","position":2,"name":"小众软件"}
+{"group_id":"makers","position":3,"name":"Zenn AI"}
+{"group_id":"makers","position":4,"name":"Qiita トレンド"}
 {"group_id":"official_blogs","position":0,"name":"OpenAI news"}
 {"group_id":"official_blogs","position":1,"name":"Google DeepMind blog"}
 {"group_id":"official_blogs","position":2,"name":"Google Research blog"}
