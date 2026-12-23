@@ -28,7 +28,8 @@
     "0024_event_points.sql",
     "0025_model_call_failure.sql",
     "0026_report_guides.sql",
-    "0027_launch_notes.sql"
+    "0027_launch_notes.sql",
+    "0028_model_call_rate_limit.sql"
   ],
   "tables": {
     "settings": {
@@ -50,22 +51,22 @@
       "rows": 599
     },
     "runs": {
-      "rows": 713
+      "rows": 737
     },
     "run_steps": {
-      "rows": 5178
+      "rows": 5686
     },
     "scan_results": {
-      "rows": 4724
+      "rows": 5145
     },
     "echoes": {
-      "rows": 18957
+      "rows": 46615
     },
     "echo_metrics": {
-      "rows": 196804
+      "rows": 251270
     },
     "topics": {
-      "rows": 15069
+      "rows": 17286
     },
     "topic_aliases": {
       "rows": 0
@@ -80,34 +81,34 @@
       "rows": 0
     },
     "wave_points": {
-      "rows": 46275
+      "rows": 51952
     },
     "event_points": {
-      "rows": 14310
+      "rows": 19987
     },
     "event_deliveries": {
-      "rows": 13
+      "rows": 37
     },
     "summaries": {
-      "rows": 889
+      "rows": 951
     },
     "summary_texts": {
-      "rows": 2655
+      "rows": 2815
     },
     "summary_evidence": {
-      "rows": 2037
+      "rows": 2222
     },
     "report_guides": {
-      "rows": 6
+      "rows": 14
     },
     "report_guide_texts": {
-      "rows": 12
+      "rows": 32
     },
     "launch_notes": {
-      "rows": 0
+      "rows": 64
     },
     "events": {
-      "rows": 496
+      "rows": 653
     },
     "predictions": {
       "rows": 140
