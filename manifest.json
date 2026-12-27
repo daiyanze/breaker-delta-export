@@ -51,22 +51,22 @@
       "rows": 599
     },
     "runs": {
-      "rows": 809
+      "rows": 833
     },
     "run_steps": {
-      "rows": 7270
+      "rows": 7798
     },
     "scan_results": {
-      "rows": 6408
+      "rows": 6829
     },
     "echoes": {
-      "rows": 50974
+      "rows": 52109
     },
     "echo_metrics": {
-      "rows": 402162
+      "rows": 463368
     },
     "topics": {
-      "rows": 20441
+      "rows": 21324
     },
     "topic_aliases": {
       "rows": 0
@@ -81,34 +81,34 @@
       "rows": 0
     },
     "wave_points": {
-      "rows": 62986
+      "rows": 66050
     },
     "event_points": {
-      "rows": 31021
+      "rows": 34085
     },
     "event_deliveries": {
-      "rows": 73
+      "rows": 85
     },
     "summaries": {
-      "rows": 975
+      "rows": 977
     },
     "summary_texts": {
-      "rows": 2911
+      "rows": 2919
     },
     "summary_evidence": {
-      "rows": 2305
+      "rows": 2311
     },
     "report_guides": {
-      "rows": 35
+      "rows": 42
     },
     "report_guide_texts": {
-      "rows": 48
+      "rows": 60
     },
     "launch_notes": {
-      "rows": 168
+      "rows": 192
     },
     "events": {
-      "rows": 724
+      "rows": 732
     },
     "predictions": {
       "rows": 140
