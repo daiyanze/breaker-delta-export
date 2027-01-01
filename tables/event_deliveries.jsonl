@@ -4,6 +4,7 @@
 {"event_id":"t034459821b84436f99662349","revision":8,"kind":"digest","reason":"morning:2026-12-30","at":1798585488430}
 {"event_id":"t04945460b90f4f4c9e45efa2","revision":3,"kind":"digest","reason":"morning:2026-12-30","at":1798585488430}
 {"event_id":"t059625161a6d4f62982e2355","revision":5,"kind":"digest","reason":"morning:2026-12-22","at":1797912338226}
+{"event_id":"t0d01492935924e2ea8f9a21c","revision":3,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
 {"event_id":"t0f08d76f306142e999578a91","revision":10,"kind":"digest","reason":"morning:2026-12-20","at":1797721310610}
 {"event_id":"t0f08d76f306142e999578a91","revision":16,"kind":"digest","reason":"morning:2026-12-22","at":1797912338226}
 {"event_id":"t0fc2db4bc0874a64810f10d0","revision":3,"kind":"digest","reason":"morning:2026-12-22","at":1797912338226}
@@ -29,8 +30,10 @@
 {"event_id":"t33847ed1ff1345d6b9b4af85","revision":5,"kind":"digest","reason":"morning:2026-12-22","at":1797912338226}
 {"event_id":"t339d2f9f7a2740a4983c22b3","revision":2,"kind":"digest","reason":"morning:2026-12-25","at":1798153474903}
 {"event_id":"t33f28f9b61f446e49f858bf3","revision":5,"kind":"digest","reason":"morning:2026-12-24","at":1798066977126}
+{"event_id":"t35517b3fbee3458f96458cb9","revision":4,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
 {"event_id":"t3567edcf805d41b08f3621fc","revision":3,"kind":"digest","reason":"morning:2026-12-26","at":1798239889839}
 {"event_id":"t3d8d6307415f46a29ed3c0e1","revision":5,"kind":"digest","reason":"morning:2026-12-25","at":1798153474903}
+{"event_id":"t45130fb39c8941f7b5a0e335","revision":4,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
 {"event_id":"t452e4f2e69624258a9458685","revision":9,"kind":"digest","reason":"morning:2026-12-20","at":1797721310610}
 {"event_id":"t452e4f2e69624258a9458685","revision":10,"kind":"digest","reason":"morning:2026-12-22","at":1797912338226}
 {"event_id":"t45f1a040303e4ad8a39e5b40","revision":3,"kind":"digest","reason":"morning:2026-12-22","at":1797912338226}
@@ -45,6 +48,8 @@
 {"event_id":"t59fca64981a54e5f954ba752","revision":3,"kind":"digest","reason":"morning:2026-12-30","at":1798585488430}
 {"event_id":"t5b618ec24d314398b1959b35","revision":3,"kind":"digest","reason":"morning:2026-12-29","at":1798499019491}
 {"event_id":"t5c76feb1bc634a8cadc2ae46","revision":5,"kind":"digest","reason":"morning:2026-12-29","at":1798499019491}
+{"event_id":"t5cc564f465d1411cb75f219e","revision":2,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
+{"event_id":"t5d234cbe85824627aea10acb","revision":2,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
 {"event_id":"t5ff427618fea45549fe47d8a","revision":4,"kind":"digest","reason":"morning:2026-12-26","at":1798239889839}
 {"event_id":"t60a0cd9459df4a62ada0c025","revision":2,"kind":"digest","reason":"morning:2026-12-22","at":1797912338226}
 {"event_id":"t640046fcc7c14c5c8ad4017c","revision":2,"kind":"digest","reason":"morning:2026-12-27","at":1798326197465}
@@ -55,6 +60,7 @@
 {"event_id":"t6ac891d6fcb042d9bf574941","revision":3,"kind":"digest","reason":"morning:2026-12-29","at":1798499019491}
 {"event_id":"t6ac891d6fcb042d9bf574941","revision":5,"kind":"digest","reason":"morning:2026-12-31","at":1798672086000}
 {"event_id":"t6b068108321740199fc30a3e","revision":3,"kind":"digest","reason":"morning:2026-12-29","at":1798499019491}
+{"event_id":"t6b97ea0a83054b1db89adc0b","revision":3,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
 {"event_id":"t6eb1f25783fa4e9ab035f2e6","revision":2,"kind":"digest","reason":"morning:2026-12-28","at":1798412594047}
 {"event_id":"t6f38e4249255499d892548f3","revision":3,"kind":"digest","reason":"morning:2026-12-20","at":1797721310610}
 {"event_id":"t6f38e4249255499d892548f3","revision":6,"kind":"digest","reason":"morning:2026-12-24","at":1798066977126}
@@ -69,6 +75,7 @@
 {"event_id":"t82df0e0702474d59957c73bf","revision":7,"kind":"digest","reason":"morning:2026-12-28","at":1798412594047}
 {"event_id":"t82df0e0702474d59957c73bf","revision":9,"kind":"digest","reason":"morning:2026-12-29","at":1798499019491}
 {"event_id":"t82df0e0702474d59957c73bf","revision":10,"kind":"digest","reason":"morning:2026-12-30","at":1798585488430}
+{"event_id":"t82df0e0702474d59957c73bf","revision":11,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
 {"event_id":"t89752f3be8ae46749803eee9","revision":3,"kind":"digest","reason":"morning:2026-12-24","at":1798066977126}
 {"event_id":"t8c5d9e40da794b9c900651a8","revision":2,"kind":"digest","reason":"morning:2026-12-26","at":1798239889839}
 {"event_id":"t90d3a017dbbe450087f4d3e6","revision":3,"kind":"digest","reason":"morning:2026-12-27","at":1798326197465}
@@ -95,6 +102,8 @@
 {"event_id":"tb5559b36951d4953b61ee2cb","revision":3,"kind":"digest","reason":"morning:2026-12-23","at":1797980739618}
 {"event_id":"tb808f79c603c424b9e2b3187","revision":2,"kind":"digest","reason":"morning:2026-12-28","at":1798412594047}
 {"event_id":"tb808f79c603c424b9e2b3187","revision":3,"kind":"digest","reason":"morning:2026-12-29","at":1798499019491}
+{"event_id":"tb890bd2228ec4826a69ac051","revision":7,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
+{"event_id":"tba4067fbb2694f3886c5468e","revision":2,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
 {"event_id":"tbb5fcc42977a4f7e9acc651b","revision":5,"kind":"digest","reason":"morning:2026-12-25","at":1798153474903}
 {"event_id":"tbd10b46f2f854ef69ad0a9df","revision":3,"kind":"digest","reason":"morning:2026-12-24","at":1798066977126}
 {"event_id":"tc0da4ce236b24f448201d39b","revision":2,"kind":"digest","reason":"morning:2026-12-28","at":1798412594047}
@@ -107,10 +116,12 @@
 {"event_id":"td37f8471a4ac4a308b647b27","revision":4,"kind":"digest","reason":"morning:2026-12-20","at":1797721310610}
 {"event_id":"td3a532f7b3e34bae904d4201","revision":2,"kind":"digest","reason":"morning:2026-12-27","at":1798326197465}
 {"event_id":"td3f208c3be07479f87abeef4","revision":3,"kind":"digest","reason":"morning:2026-12-29","at":1798499019491}
+{"event_id":"td3f208c3be07479f87abeef4","revision":5,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
 {"event_id":"td59f28b38fbf4a9894585c76","revision":7,"kind":"digest","reason":"morning:2026-12-23","at":1797980739618}
 {"event_id":"td5f754bd064746a887f54b61","revision":2,"kind":"digest","reason":"morning:2026-12-26","at":1798239889839}
 {"event_id":"td64400a553ad4873aa3087ac","revision":1,"kind":"digest","reason":"morning:2026-12-23","at":1797980739618}
 {"event_id":"td66ad8caaeea49e58012855c","revision":3,"kind":"digest","reason":"morning:2026-12-28","at":1798412594047}
+{"event_id":"td6e30a3a71b54f6f89c3d494","revision":4,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
 {"event_id":"tdc2c8baabde3475d951c4c40","revision":2,"kind":"digest","reason":"morning:2026-12-23","at":1797980739618}
 {"event_id":"tdff9fd78500c436b81fa2aff","revision":2,"kind":"digest","reason":"morning:2026-12-30","at":1798585488430}
 {"event_id":"te2d2ab3df694440398f7aed4","revision":4,"kind":"digest","reason":"morning:2026-12-29","at":1798499019491}
@@ -120,6 +131,7 @@
 {"event_id":"tebf9a7db457f40318879415c","revision":3,"kind":"digest","reason":"morning:2026-12-31","at":1798672086000}
 {"event_id":"tf36d2c2465a94de7bfd92c1b","revision":1,"kind":"digest","reason":"morning:2026-12-26","at":1798239889839}
 {"event_id":"tf36d2c2465a94de7bfd92c1b","revision":2,"kind":"digest","reason":"morning:2026-12-28","at":1798412594047}
+{"event_id":"tf3b93c82caaf4878aa736997","revision":4,"kind":"digest","reason":"morning:2027-01-01","at":1798758220361}
 {"event_id":"tf8bdb50a4da641449dedbdb4","revision":2,"kind":"digest","reason":"morning:2026-12-29","at":1798499019491}
 {"event_id":"tfbfa5b83952842f69d8eba11","revision":2,"kind":"digest","reason":"morning:2026-12-23","at":1797980739618}
 {"event_id":"tfbfa5b83952842f69d8eba11","revision":3,"kind":"digest","reason":"morning:2026-12-24","at":1798066977126}
